@@ -10,7 +10,8 @@ on:
 
 jobs:
   run-tests:
-    runs-on: ubuntu-latest
+    # runs-on: ubuntu-latest
+    runs-on: ec2-gh-runner 
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
